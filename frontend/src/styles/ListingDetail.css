@@ -1,0 +1,142 @@
+.listing-detail {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.listing-images {
+  position: sticky;
+  top: 100px;
+  height: fit-content;
+}
+
+.listing-images img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.listing-content h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.listing-meta {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.listing-meta span {
+  background: #f0f0f0;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.listing-meta .category {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.listing-meta .type {
+  background: #f3e5f5;
+  color: #7b1fa2;
+}
+
+.listing-meta .price {
+  background: #e8f5e9;
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+section h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.description p {
+  line-height: 1.8;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.seller-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  border: 2px solid #e0e0e0;
+}
+
+.seller-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.seller-card p {
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.seller-card a,
+.seller-card button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.seller-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+}
+
+.impact-notice {
+  background: linear-gradient(135deg, #e8f5e9 0%, #f1f8e9 100%);
+  border-left: 4px solid #2e7d32;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.impact-notice h3 {
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+
+.impact-notice p {
+  color: #558b2f;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .listing-detail {
+    grid-template-columns: 1fr;
+  }
+
+  .listing-images {
+    position: static;
+  }
+
+  .listing-content h1 {
+    font-size: 24px;
+  }
+}
